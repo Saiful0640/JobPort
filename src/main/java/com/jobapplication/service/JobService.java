@@ -1,6 +1,6 @@
 package com.jobapplication.service;
 
-import com.jobapplication.model.Job.Job;
+import com.jobapplication.model.Job;
 
 import java.util.List;
 

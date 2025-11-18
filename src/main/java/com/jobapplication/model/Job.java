@@ -1,14 +1,17 @@
-package com.jobapplication.model.Job;
+package com.jobapplication.model;
 
 public class Job {
 
 
-    private long id;
+    private Long id;
     private String title;
     private String description;
     private String minSalary;
     private String maxSalary;
     private String location;
+    private Long companyId;
+
+    public Job(){};
 
     public Job(long id, String title, String description, String minSalary, String maxSalary, String location) {
         this.id = id;
@@ -18,6 +21,7 @@ public class Job {
         this.maxSalary = maxSalary;
         this.location = location;
     }
+
 
     public long getId() {
         return id;
@@ -65,5 +69,13 @@ public class Job {
 
     public void setLocation(String location) {
         this.location = location;
+    }
+
+    public Long getCompanyId() {
+        return companyId;
+    }
+
+    public void setCompanyId(Long companyId) {
+        this.companyId = companyId;
     }
 }

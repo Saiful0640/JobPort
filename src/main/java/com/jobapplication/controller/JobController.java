@@ -1,11 +1,9 @@
 package com.jobapplication.controller;
 
-import com.jobapplication.model.Job.Job;
+import com.jobapplication.model.Job;
 import com.jobapplication.service.JobService;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
-import java.util.ArrayList;
 import java.util.List;
 
 @RestController

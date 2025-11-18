@@ -1,6 +1,6 @@
 package com.jobapplication.serviceImpl;
 
-import com.jobapplication.model.Job.Job;
+import com.jobapplication.model.Job;
 import com.jobapplication.service.JobService;
 import org.springframework.stereotype.Service;
 
